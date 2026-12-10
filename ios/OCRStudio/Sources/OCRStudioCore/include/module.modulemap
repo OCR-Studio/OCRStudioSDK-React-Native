@@ -1,0 +1,7 @@
+module OCRStudioCore {
+    module objcocrstudiosdk {
+        umbrella "objcocrstudiosdk"
+        export *
+        module * { export * }
+    }
+}

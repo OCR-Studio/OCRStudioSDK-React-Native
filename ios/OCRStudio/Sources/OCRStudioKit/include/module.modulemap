@@ -1,0 +1,11 @@
+module OCRStudioKit {
+    header "OCRStudioSDKInstance.h"
+    header "OCRStudioSDKViewController.h"
+    header "OCRStudioSDKCaptureButton.h"
+    header "OCRStudioSDKQuadrangleView.h"
+    header "OCRStudioSDKRoiView.h"
+    header "OCRStudioSDKCameraFocusSquare.h"
+    header "OCRStudioSDKCameraManager.h"
+    header "OCRStudioSDKVideoPreviewView.h"
+    export *
+}
